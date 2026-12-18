@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.launchdeck",
+  "appName": "LaunchDeck",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
